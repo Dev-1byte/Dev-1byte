@@ -24,8 +24,13 @@
 </p>
 
 ## 📊 Estadísticas de GitHub
-
-<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dev-1byte&show_icons=true&theme=tokyonight&hide_border=true" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-1byte&layout=compact&theme=tokyonight&hide_border=true" /> </p>
+<!-- 
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dev-1byte&show_icons=true&theme=tokyonight&hide_border=true" /> <img height="170" 
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-1byte&layout=compact&theme=tokyonight&hide_border=true" /> </p> -->
+<p align="center">
+  <img height="170" src="https://vercel.app" />
+  <img height="170" src="https://vercel.app" />
+</p>
 
 ## 🚀 Proyectos destacados
 
